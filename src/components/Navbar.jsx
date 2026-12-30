@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Droplets, Menu, X, ArrowUpRight } from 'lucide-react';
+import { Menu, X, ArrowUpRight } from 'lucide-react';
 
 const NAV_LINKS = [
   { label: 'Technology', href: '#technology' },
@@ -14,13 +14,12 @@ export default function Navbar({ onBookInspection }) {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-        <a href="#" className="flex items-center gap-2.5 text-white group">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 shadow-lg shadow-cyan-500/20">
-            <Droplets className="h-5 w-5 text-white" />
-          </span>
-          <span className="font-display text-lg font-bold tracking-tight">
-            Washroom<span className="text-cyan-400">.lk</span>
-          </span>
+        <a href="#" className="flex h-11 items-center overflow-hidden rounded-lg bg-white px-2.5 shadow-sm">
+          <img
+            src="/images/logo.png"
+            alt="Washroom.lk"
+            className="h-28 w-auto max-w-none object-contain"
+          />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

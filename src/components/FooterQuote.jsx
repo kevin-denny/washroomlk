@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Droplets, MapPin, Phone, Mail, CheckCircle2, Send } from 'lucide-react';
+import { MapPin, Phone, Mail, CheckCircle2, Send } from 'lucide-react';
 
 const ISSUE_TYPES = [
   'Ceiling Dampness / Seepage Below',
@@ -29,13 +29,12 @@ export default function FooterQuote() {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <a href="#" className="inline-flex items-center gap-2.5 text-white">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600">
-                <Droplets className="h-5 w-5 text-white" />
-              </span>
-              <span className="font-display text-xl font-bold tracking-tight">
-                Washroom<span className="text-cyan-400">.lk</span>
-              </span>
+            <a href="#" className="inline-flex h-12 items-center overflow-hidden rounded-lg bg-white px-3 shadow-sm">
+              <img
+                src="/images/logo.png"
+                alt="Washroom.lk"
+                className="h-32 w-auto max-w-none object-contain"
+              />
             </a>
 
             <h2 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white">
